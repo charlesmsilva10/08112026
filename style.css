@@ -1,5 +1,10 @@
+@import url(styles/base/variables.css);
+
+section {
+    background-color: var(--cor-secundaria);
+}
+
 .container {
-    background-color: bisque;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -8,7 +13,7 @@
 
 .divInterna {
     width: 500px;
-    background-color: aquamarine;
+    background-color: var(--cor-primaria);
     align-items: center;
     display: flex;
     flex-direction: column;
@@ -16,4 +21,3 @@
     align-items: center;
     margin: 50px;
 }
-
